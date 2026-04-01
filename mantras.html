@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Didge Mantras</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Quicksand:wght@400;600&display=swap');
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Quicksand', sans-serif;
+      background: linear-gradient(135deg, #e8f5e9 0%, #fff8e1 50%, #e3f2fd 100%);
+      min-height: 100vh;
+      padding: 2rem;
+      color: #3e2723;
+    }
+
+    @media print {
+      body { background: white; padding: 1rem; }
+      .mantra-card { break-inside: avoid; box-shadow: none; border: 1px solid #ccc; }
+    }
+
+    h1 {
+      font-family: 'Caveat', cursive;
+      font-size: 3.5rem;
+      text-align: center;
+      color: #5d4037;
+      margin-bottom: 0.5rem;
+    }
+
+    .subtitle {
+      text-align: center;
+      font-size: 1rem;
+      color: #8d6e63;
+      margin-bottom: 2rem;
+    }
+
+    .mantras {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .mantra-card {
+      background: rgba(255, 255, 255, 0.85);
+      border-radius: 1rem;
+      padding: 1.5rem;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .mantra-card::before {
+      content: attr(data-icon);
+      position: absolute;
+      top: 0.5rem;
+      right: 0.75rem;
+      font-size: 1.5rem;
+      opacity: 0.6;
+    }
+
+    .mantra-name {
+      font-family: 'Caveat', cursive;
+      font-size: 1.8rem;
+      color: #6d4c41;
+      margin-bottom: 0.5rem;
+    }
+
+    .mantra-pattern {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin-bottom: 1rem;
+    }
+
+    .mantra-pattern .accent {
+      font-weight: 600;
+      color: #2e7d32;
+    }
+
+    .mantra-meta {
+      display: flex;
+      gap: 1rem;
+      font-size: 0.85rem;
+      color: #8d6e63;
+    }
+
+    .mantra-meta span::before {
+      margin-right: 0.3rem;
+    }
+  </style>
+</head>
+<body>
+  <h1>Didge Mantras</h1>
+  <p class="subtitle">breathe deep, play slow, let it flow</p>
+
+  <div class="mantras">
+    <div class="mantra-card" data-icon="🌿">
+      <div class="mantra-name">nAkEd!</div>
+      <div class="mantra-pattern">
+        <span class="accent">DID</span> you <span class="accent">KNOW</span>,
+        <span class="accent">DID</span> you <span class="accent">KNOW</span>,
+        we were <span class="accent">BORN</span> without <span class="accent">CLOTHES</span>
+      </div>
+      <div class="mantra-meta">
+        <span>12 beats</span>
+        <span>AAB</span>
+      </div>
+    </div>
+
+    <div class="mantra-card" data-icon="🌳">
+      <div class="mantra-name">Be on guard</div>
+      <div class="mantra-pattern">
+        <span class="accent">BORN</span> to be <span class="accent">CLEV</span>-er,
+        too <span class="accent">CLEV</span>-er to be too <span class="accent">CLEV</span>-er
+      </div>
+      <div class="mantra-meta">
+        <span>13 beats</span>
+        <span>AB</span>
+      </div>
+    </div>
+
+    <div class="mantra-card" data-icon="🍃">
+      <div class="mantra-name">Clean slate, one shot</div>
+      <div class="mantra-pattern">
+        <span class="accent">BORN</span> to-<span class="accent">DAY</span>
+        to <span class="accent">DIE</span> to-<span class="accent">MOR</span>-row
+      </div>
+      <div class="mantra-meta">
+        <span>8 beats</span>
+        <span>Single phrase</span>
+      </div>
+    </div>
+
+    <div class="mantra-card" data-icon="🌱">
+      <div class="mantra-name">hungry</div>
+      <div class="mantra-pattern">
+        <span class="accent">GIM</span>-me <span class="accent">MORE</span>,
+        <span class="accent">GIM</span>-me <span class="accent">MORE</span>,
+        <span class="accent">GIM</span>-me <span class="accent">GIM</span>-me <span class="accent">MORE MORE</span>
+      </div>
+      <div class="mantra-meta">
+        <span>12 beats</span>
+        <span>AAB'</span>
+      </div>
+    </div>
+
+    <div class="mantra-card" data-icon="🌊">
+      <div class="mantra-name">Let it go</div>
+      <div class="mantra-pattern">
+        <span class="accent">LET</span> it <span class="accent">GO</span>, let it <span class="accent">GO</span>,
+        don't you <span class="accent">HOLD</span> on to what you <span class="accent">KNOW</span>
+      </div>
+      <div class="mantra-meta">
+        <span>16 beats</span>
+        <span>ABAB</span>
+      </div>
+    </div>
+
+    <div class="mantra-card" data-icon="🌀">
+      <div class="mantra-name">Spiral</div>
+      <div class="mantra-pattern">
+        <span class="accent">ROUND</span> and <span class="accent">ROUND</span> and <span class="accent">ROUND</span> we <span class="accent">GO</span>,
+        <span class="accent">WHERE</span> we <span class="accent">STOP</span>...
+      </div>
+      <div class="mantra-meta">
+        <span>10 beats</span>
+        <span>AA'</span>
+      </div>
+    </div>
+
+    <div class="mantra-card" data-icon="🔥">
+      <div class="mantra-name">Firekeeper</div>
+      <div class="mantra-pattern">
+        <span class="accent">FEED</span> the <span class="accent">FLAME</span>,
+        <span class="accent">FEED</span> the <span class="accent">FLAME</span>,
+        let it <span class="accent">BURN</span> a-<span class="accent">WAY</span> the <span class="accent">SHAME</span>
+      </div>
+      <div class="mantra-meta">
+        <span>12 beats</span>
+        <span>AAB</span>
+      </div>
+    </div>
+
+    <div class="mantra-card" data-icon="✨">
+      <div class="mantra-name">Night sky</div>
+      <div class="mantra-pattern">
+        <span class="accent">STARS</span> a-<span class="accent">BOVE</span>,
+        <span class="accent">EARTH</span> be-<span class="accent">LOW</span>,
+        <span class="accent">BREATH</span> with-<span class="accent">IN</span>,
+        <span class="accent">LET</span> it <span class="accent">GO</span>
+      </div>
+      <div class="mantra-meta">
+        <span>16 beats</span>
+        <span>ABCD</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

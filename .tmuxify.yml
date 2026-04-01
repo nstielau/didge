@@ -1,0 +1,5 @@
+name: didge
+panes:
+  - claude
+  - ""
+layout: even-horizontal
